@@ -1,0 +1,22 @@
+body {
+  background: linear-gradient(135deg, #f9f9f9, #ffe8d6);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-weight: bold;
+}
+
+.card {
+  background: linear-gradient(135deg, #f6d365, #c78f6b);
+  color: #fff;
+  border-radius: 15px;
+}
+
+.meal-thumb {
+  border-radius: 10px;
+}
+
+.btn {
+  font-weight: bold;
+}
